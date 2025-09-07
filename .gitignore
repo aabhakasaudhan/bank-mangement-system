@@ -1,0 +1,31 @@
+# Build output
+target/
+out/
+build/
+dist/
+*.class
+*.jar
+*.war
+*.ear
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.nb-gradle/
+nbproject/private/
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs & temp
+*.log
+*.tmp
+
+# Env/config secrets (add if you use them)
+*.env
+*.properties
+*.yml
