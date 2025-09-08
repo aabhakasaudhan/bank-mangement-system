@@ -7,7 +7,7 @@ public class Conn {
     public Conn(){
         try{
             //register the driver
-            c=DriverManager.getConnection("jdbc:mysql:///bankmanagementsystem","root","yourpassword");//create connection
+            c=DriverManager.getConnection("jdbc:mysql:///bankmanagementsystem","root","rim1234@");//create connection
             s=c.createStatement();//statement is created
         }
 
